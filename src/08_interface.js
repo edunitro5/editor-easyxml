@@ -316,7 +316,7 @@ function ajudaAtalhos() {
   ].map(([k, d]) => `<tr><td style="padding:3px 12px 3px 0;white-space:nowrap"><code>${k}</code></td><td>${d}</td></tr>`).join('')}</table>`, [{ t: 'Fechar', v: 1, cls: 'pri', def: 1, esc: 1 }]);
 }
 function sobre() {
-  dlgAbrir('Sobre', `<div style="display:flex;gap:12px;align-items:center"><img src="${$('favicon').href}" width="48" height="48"><div><b style="font-size:14px">Editor Easy XML v7</b><br>Telas Easy XML para SINUMERIK 808D / 828D / ONE e telas .COM do HMI Advanced.<br><span class="dica">Baseado no Programming Manual Easy XML 04/2026 (828D e ONE) e nos exemplos Siemens.</span></div></div>`, [{ t: 'OK', v: 1, cls: 'pri', def: 1, esc: 1 }]);
+  dlgAbrir('Sobre', `<div style="display:flex;gap:12px;align-items:center"><img src="${$('favicon').href}" width="80" height="80"><div><b style="font-size:14px">Editor Easy XML v7</b><br>Telas Easy XML para SINUMERIK 808D / 828D / ONE e telas .COM do HMI Advanced.<br><span class="dica">Baseado no Programming Manual Easy XML 04/2026 (828D e ONE) e nos exemplos Siemens.</span><br><span style="font-size:11px">Desenvolvido por <b>EH Tech Automation Works</b></span></div></div>`, [{ t: 'OK', v: 1, cls: 'pri', def: 1, esc: 1 }]);
 }
 
 // atalhos de programa
