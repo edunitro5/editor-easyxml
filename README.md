@@ -1,3 +1,5 @@
+<p align="center"><img src="docs/logo.png" alt="EH Tech Automation Works" width="260"></p>
+
 # Editor Easy XML
 
 Editor gráfico de telas **Easy XML** para comandos **SINUMERIK 808D / 828D / ONE** e de telas **.COM** (HMI Advanced do 840D clássico e Run MyScreens do SINUMERIK Operate).
@@ -45,3 +47,7 @@ Para alterar: edite os arquivos de `src/` e rode `python build.py`.
   barras com `barstyle`) vêm do manual do 828D/ONE (SW 5.25); confirme no 808D antes de usar em produção.
 - Os arquivos gerados devem sempre ser testados na máquina / no simulador antes de entrar em produção.
 - SINUMERIK, Create MyScreens, Run MyScreens e Access MyMachine são marcas da Siemens AG. Este projeto não tem vínculo com a Siemens.
+
+---
+
+<p align="center"><img src="docs/logo.png" alt="EH Tech" width="90"><br>Desenvolvido por <b>EH Tech Automation Works</b> — assistência técnica em CNC e PLC Siemens<br><a href="https://www.instagram.com/ehtech_automationworks/">@ehtech_automationworks</a></p>
