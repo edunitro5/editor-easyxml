@@ -1,0 +1,5 @@
+*.vbs text eol=crlf
+*.txt text eol=crlf
+*.ico binary
+*.html text eol=lf
+*.js text eol=lf

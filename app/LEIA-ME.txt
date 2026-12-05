@@ -1,0 +1,20 @@
+EDITOR EASY XML - INSTALAÇÃO
+
+1. Extraia esta pasta "EditorEasyXML" para um lugar fixo,
+   por exemplo C:\EditorEasyXML  (não use a pasta Downloads).
+
+2. Dê dois cliques em "Criar atalho na area de trabalho.vbs".
+   Aparece o ícone "Editor Easy XML" na Área de Trabalho e no Menu Iniciar.
+
+3. Abra o editor pelo atalho. Ele abre numa janela própria, sem barra de
+   endereço e sem abas, como um programa. Dá para fixar na barra de tarefas
+   (botão direito no ícone da janela > Fixar na barra de tarefas).
+
+Requisitos: Windows 10 ou 11 com Microsoft Edge (já vem instalado)
+ou Google Chrome. Não precisa de internet nem de instalação.
+
+Se o Windows mostrar um aviso ao rodar o .vbs (arquivo baixado da internet):
+botão direito no arquivo > Propriedades > marque "Desbloquear" > OK.
+
+O projeto em andamento fica salvo automaticamente. Para guardar ou levar para
+outro computador use Arquivo > Salvar projeto (gera um .json).
